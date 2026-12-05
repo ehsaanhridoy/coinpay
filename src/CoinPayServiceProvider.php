@@ -1,9 +1,9 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay;
+namespace Sario\CoinPay;
 
-use EhsaanHridoy\CoinPay\Console\Commands\VerifyCoinPayInvoicesCommand;
 use Illuminate\Support\ServiceProvider;
+use Sario\CoinPay\Console\Commands\VerifyCoinPayInvoicesCommand;
 
 class CoinPayServiceProvider extends ServiceProvider
 {

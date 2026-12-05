@@ -1,6 +1,6 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Exceptions;
+namespace Sario\CoinPay\Exceptions;
 
 use RuntimeException;
 

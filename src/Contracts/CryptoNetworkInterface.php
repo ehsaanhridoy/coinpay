@@ -1,6 +1,6 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Contracts;
+namespace Sario\CoinPay\Contracts;
 
 use Carbon\Carbon;
 

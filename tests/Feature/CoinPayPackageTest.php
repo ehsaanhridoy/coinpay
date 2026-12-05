@@ -1,18 +1,18 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Tests\Feature;
+namespace Sario\CoinPay\Tests\Feature;
 
-use EhsaanHridoy\CoinPay\Concerns\HasCoinPayInvoices;
-use EhsaanHridoy\CoinPay\Contracts\ReceivesCoinPayDeposits;
-use EhsaanHridoy\CoinPay\Events\CoinPayDepositApproved;
-use EhsaanHridoy\CoinPay\Events\CoinPayInvoiceCreated;
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
-use EhsaanHridoy\CoinPay\Networks\Trc20Network;
-use EhsaanHridoy\CoinPay\Tests\TestCase;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Http;
+use Sario\CoinPay\Concerns\HasCoinPayInvoices;
+use Sario\CoinPay\Contracts\ReceivesCoinPayDeposits;
+use Sario\CoinPay\Events\CoinPayDepositApproved;
+use Sario\CoinPay\Events\CoinPayInvoiceCreated;
+use Sario\CoinPay\Facades\CoinPay;
+use Sario\CoinPay\Models\CoinPayInvoice;
+use Sario\CoinPay\Networks\Trc20Network;
+use Sario\CoinPay\Tests\TestCase;
 
 class FakePayableUser extends Model implements ReceivesCoinPayDeposits
 {

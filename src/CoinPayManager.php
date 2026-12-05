@@ -1,21 +1,21 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay;
+namespace Sario\CoinPay;
 
 use Closure;
-use EhsaanHridoy\CoinPay\Contracts\CryptoNetworkInterface;
-use EhsaanHridoy\CoinPay\Contracts\ReceivesCoinPayDeposits;
-use EhsaanHridoy\CoinPay\Events\CoinPayDepositApproved;
-use EhsaanHridoy\CoinPay\Events\CoinPayInvoiceCreated;
-use EhsaanHridoy\CoinPay\Events\CoinPayInvoiceExpired;
-use EhsaanHridoy\CoinPay\Exceptions\CoinPayException;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
+use Sario\CoinPay\Contracts\CryptoNetworkInterface;
+use Sario\CoinPay\Contracts\ReceivesCoinPayDeposits;
+use Sario\CoinPay\Events\CoinPayDepositApproved;
+use Sario\CoinPay\Events\CoinPayInvoiceCreated;
+use Sario\CoinPay\Events\CoinPayInvoiceExpired;
+use Sario\CoinPay\Exceptions\CoinPayException;
+use Sario\CoinPay\Models\CoinPayInvoice;
 
 class CoinPayManager
 {

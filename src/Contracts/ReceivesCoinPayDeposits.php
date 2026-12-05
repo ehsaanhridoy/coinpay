@@ -1,8 +1,8 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Contracts;
+namespace Sario\CoinPay\Contracts;
 
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
+use Sario\CoinPay\Models\CoinPayInvoice;
 
 interface ReceivesCoinPayDeposits
 {

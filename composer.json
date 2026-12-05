@@ -1,5 +1,5 @@
 {
-    "name": "ehsaanhridoy/coin-pay",
+    "name": "sario/coin-pay",
     "description": "Self-hosted, zero-fee, non-custodial direct blockchain payment gateway for Laravel supporting USDT (BEP-20 & TRC-20) and Litecoin (LTC) with collision-free micro-offsets and RPC failover.",
     "keywords": [
         "laravel",
@@ -14,14 +14,14 @@
         "web3",
         "non-custodial",
         "coin-pay",
-        "ehsaanhridoy"
+        "sario"
     ],
-    "homepage": "https://github.com/ehsaanhridoy/coin-pay",
+    "homepage": "https://github.com/sario/coin-pay",
     "license": "MIT",
     "type": "library",
     "authors": [
         {
-            "name": "Ehsaan Hridoy",
+            "name": "Sario",
             "role": "Developer"
         }
     ],
@@ -41,12 +41,12 @@
     },
     "autoload": {
         "psr-4": {
-            "EhsaanHridoy\\CoinPay\\": "src/"
+            "Sario\\CoinPay\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "EhsaanHridoy\\CoinPay\\Tests\\": "tests/"
+            "Sario\\CoinPay\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -55,10 +55,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "EhsaanHridoy\\CoinPay\\CoinPayServiceProvider"
+                "Sario\\CoinPay\\CoinPayServiceProvider"
             ],
             "aliases": {
-                "CoinPay": "EhsaanHridoy\\CoinPay\\Facades\\CoinPay"
+                "CoinPay": "Sario\\CoinPay\\Facades\\CoinPay"
             }
         }
     },

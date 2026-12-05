@@ -1,9 +1,9 @@
 <?php
 
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
-use EhsaanHridoy\CoinPay\Networks\Bep20Network;
-use EhsaanHridoy\CoinPay\Networks\LtcNetwork;
-use EhsaanHridoy\CoinPay\Networks\Trc20Network;
+use Sario\CoinPay\Models\CoinPayInvoice;
+use Sario\CoinPay\Networks\Bep20Network;
+use Sario\CoinPay\Networks\LtcNetwork;
+use Sario\CoinPay\Networks\Trc20Network;
 
 return [
 

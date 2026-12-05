@@ -1,9 +1,9 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Console\Commands;
+namespace Sario\CoinPay\Console\Commands;
 
-use EhsaanHridoy\CoinPay\CoinPayManager;
 use Illuminate\Console\Command;
+use Sario\CoinPay\CoinPayManager;
 use Throwable;
 
 class VerifyCoinPayInvoicesCommand extends Command

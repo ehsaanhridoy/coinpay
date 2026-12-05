@@ -1,13 +1,13 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Networks;
+namespace Sario\CoinPay\Networks;
 
 use Carbon\Carbon;
-use EhsaanHridoy\CoinPay\CoinPayManager;
-use EhsaanHridoy\CoinPay\Contracts\CryptoNetworkInterface;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
+use Sario\CoinPay\CoinPayManager;
+use Sario\CoinPay\Contracts\CryptoNetworkInterface;
 use Throwable;
 
 class LtcNetwork implements CryptoNetworkInterface

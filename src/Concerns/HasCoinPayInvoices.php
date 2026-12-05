@@ -1,10 +1,10 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Concerns;
+namespace Sario\CoinPay\Concerns;
 
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
+use Sario\CoinPay\Facades\CoinPay;
+use Sario\CoinPay\Models\CoinPayInvoice;
 
 trait HasCoinPayInvoices
 {

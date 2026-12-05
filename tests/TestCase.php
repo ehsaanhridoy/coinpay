@@ -1,13 +1,13 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Tests;
+namespace Sario\CoinPay\Tests;
 
-use EhsaanHridoy\CoinPay\CoinPayServiceProvider;
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Foundation\Application;
 use Illuminate\Support\Facades\Schema;
 use Orchestra\Testbench\TestCase as Orchestra;
+use Sario\CoinPay\CoinPayServiceProvider;
+use Sario\CoinPay\Facades\CoinPay;
 
 abstract class TestCase extends Orchestra
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Events;
+namespace Sario\CoinPay\Events;
 
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Foundation\Events\Dispatchable;
 use Illuminate\Queue\SerializesModels;
+use Sario\CoinPay\Models\CoinPayInvoice;
 
 class CoinPayDepositApproved
 {

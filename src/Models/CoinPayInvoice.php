@@ -1,11 +1,11 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Models;
+namespace Sario\CoinPay\Models;
 
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphTo;
+use Sario\CoinPay\Facades\CoinPay;
 
 class CoinPayInvoice extends Model
 {

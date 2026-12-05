@@ -1,10 +1,10 @@
 # CoinPay — Self-Hosted Non-Custodial Crypto Gateway for Laravel
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/ehsaanhridoy/coin-pay.svg?style=flat-square)](https://packagist.org/packages/ehsaanhridoy/coin-pay)
-[![Total Downloads](https://img.shields.io/packagist/dt/ehsaanhridoy/coin-pay.svg?style=flat-square)](https://packagist.org/packages/ehsaanhridoy/coin-pay)
-[![License](https://img.shields.io/packagist/l/ehsaanhridoy/coin-pay.svg?style=flat-square)](LICENSE)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/sario/coin-pay.svg?style=flat-square)](https://packagist.org/packages/sario/coin-pay)
+[![Total Downloads](https://img.shields.io/packagist/dt/sario/coin-pay.svg?style=flat-square)](https://packagist.org/packages/sario/coin-pay)
+[![License](https://img.shields.io/packagist/l/sario/coin-pay.svg?style=flat-square)](LICENSE)
 
-**CoinPay** (`ehsaanhridoy/coin-pay`) is a **zero-fee, non-custodial, direct-to-wallet blockchain payment gateway** for Laravel 11, 12, and 13.
+**CoinPay** (`sario/coin-pay`) is a **zero-fee, non-custodial, direct-to-wallet blockchain payment gateway** for Laravel 11, 12, and 13.
 
 Accept **USDT (BEP-20)**, **USDT (TRC-20)**, and **Litecoin (LTC)** directly into your own cold/hot wallet addresses with **0% middleman commission**, **no KYC**, **no third-party gateway accounts**, and **no sweeping gas fees**.
 
@@ -40,7 +40,7 @@ Accept **USDT (BEP-20)**, **USDT (TRC-20)**, and **Litecoin (LTC)** directly int
 Install the package via Composer:
 
 ```bash
-composer require ehsaanhridoy/coin-pay
+composer require sario/coin-pay
 ```
 
 Publish the configuration file (optional) and run the database migration:
@@ -94,9 +94,9 @@ Add the `HasCoinPayInvoices` trait and implement `ReceivesCoinPayDeposits` on yo
 
 namespace App\Models;
 
-use EhsaanHridoy\CoinPay\Concerns\HasCoinPayInvoices;
-use EhsaanHridoy\CoinPay\Contracts\ReceivesCoinPayDeposits;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
+use Sario\CoinPay\Concerns\HasCoinPayInvoices;
+use Sario\CoinPay\Contracts\ReceivesCoinPayDeposits;
+use Sario\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 
 class User extends Authenticatable implements ReceivesCoinPayDeposits
@@ -114,7 +114,7 @@ class User extends Authenticatable implements ReceivesCoinPayDeposits
 ### 2. Create a Deposit Invoice
 
 ```php
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
+use Sario\CoinPay\Facades\CoinPay;
 
 // List all enabled & configured networks for your checkout UI
 $networks = CoinPay::getAvailableNetworks();
@@ -171,7 +171,7 @@ Besides implementing `ReceivesCoinPayDeposits` on your model, you can react to c
 Dispatched right after the approval transaction commits:
 
 ```php
-use EhsaanHridoy\CoinPay\Events\CoinPayDepositApproved;
+use Sario\CoinPay\Events\CoinPayDepositApproved;
 use Illuminate\Support\Facades\Event;
 
 Event::listen(CoinPayDepositApproved::class, function (CoinPayDepositApproved $event) {
@@ -188,8 +188,8 @@ Event::listen(CoinPayDepositApproved::class, function (CoinPayDepositApproved $e
 ### Option B: Custom Callback in `AppServiceProvider`
 
 ```php
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
+use Sario\CoinPay\Facades\CoinPay;
+use Sario\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Database\Eloquent\Model;
 
 public function boot(): void
@@ -228,7 +228,7 @@ If you store wallet addresses and API keys in a database `settings` table instea
 
 ```php
 use App\Models\Setting;
-use EhsaanHridoy\CoinPay\Facades\CoinPay;
+use Sario\CoinPay\Facades\CoinPay;
 
 public function boot(): void
 {
@@ -248,7 +248,7 @@ public function boot(): void
 
 ## Custom Blockchain Drivers
 
-Need Polygon, Arbitrum, Solana, or Dogecoin? Implement `EhsaanHridoy\CoinPay\Contracts\CryptoNetworkInterface` and register your driver:
+Need Polygon, Arbitrum, Solana, or Dogecoin? Implement `Sario\CoinPay\Contracts\CryptoNetworkInterface` and register your driver:
 
 ```php
 CoinPay::registerNetwork('polygon', \App\Crypto\PolygonUsdtNetwork::class);

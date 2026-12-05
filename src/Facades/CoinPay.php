@@ -1,13 +1,13 @@
 <?php
 
-namespace EhsaanHridoy\CoinPay\Facades;
+namespace Sario\CoinPay\Facades;
 
 use Closure;
-use EhsaanHridoy\CoinPay\CoinPayManager;
-use EhsaanHridoy\CoinPay\Contracts\CryptoNetworkInterface;
-use EhsaanHridoy\CoinPay\Models\CoinPayInvoice;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Facade;
+use Sario\CoinPay\CoinPayManager;
+use Sario\CoinPay\Contracts\CryptoNetworkInterface;
+use Sario\CoinPay\Models\CoinPayInvoice;
 
 /**
  * @method static CoinPayManager resolveConfigUsing(Closure $resolver)
