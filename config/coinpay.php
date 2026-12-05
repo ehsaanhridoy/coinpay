@@ -26,7 +26,7 @@ return [
     | and invoice reference prefix (e.g., CP-BEP20-XXXXXXXX).
     |
     */
-    'table_name' => env('COINPAY_TABLE', 'coin_pay_invoices'),
+    'table_name' => env('COINPAY_TABLE', 'coinpay_invoices'),
 
     'invoice_model' => CoinPayInvoice::class,
 

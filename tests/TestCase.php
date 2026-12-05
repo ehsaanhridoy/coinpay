@@ -45,19 +45,19 @@ abstract class TestCase extends Orchestra
             'prefix' => '',
         ]);
 
-        $app['config']->set('coin-pay.enabled', true);
-        $app['config']->set('coin-pay.reference_prefix', 'CP');
+        $app['config']->set('coinpay.enabled', true);
+        $app['config']->set('coinpay.reference_prefix', 'CP');
 
-        $app['config']->set('coin-pay.networks.bep20.enabled', true);
-        $app['config']->set('coin-pay.networks.bep20.wallet_address', '0x1111111111111111111111111111111111111111');
-        $app['config']->set('coin-pay.networks.bep20.rpc_endpoints', ['https://rpc.example.test']);
+        $app['config']->set('coinpay.networks.bep20.enabled', true);
+        $app['config']->set('coinpay.networks.bep20.wallet_address', '0x1111111111111111111111111111111111111111');
+        $app['config']->set('coinpay.networks.bep20.rpc_endpoints', ['https://rpc.example.test']);
 
-        $app['config']->set('coin-pay.networks.trc20.enabled', true);
-        $app['config']->set('coin-pay.networks.trc20.wallet_address', 'T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb');
+        $app['config']->set('coinpay.networks.trc20.enabled', true);
+        $app['config']->set('coinpay.networks.trc20.wallet_address', 'T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb');
 
-        $app['config']->set('coin-pay.networks.ltc.enabled', true);
-        $app['config']->set('coin-pay.networks.ltc.wallet_address', 'ltc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh');
-        $app['config']->set('coin-pay.networks.ltc.fallback_rate', 100.00);
+        $app['config']->set('coinpay.networks.ltc.enabled', true);
+        $app['config']->set('coinpay.networks.ltc.wallet_address', 'ltc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh');
+        $app['config']->set('coinpay.networks.ltc.fallback_rate', 100.00);
     }
 
     protected function defineDatabaseMigrations(): void

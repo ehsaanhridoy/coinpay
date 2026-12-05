@@ -45,14 +45,14 @@ class CoinPayManager
 
     public function __construct()
     {
-        $configuredDrivers = (array) config('coin-pay.drivers', []);
+        $configuredDrivers = (array) config('coinpay.drivers', []);
         foreach ($configuredDrivers as $key => $class) {
             $this->drivers[(string) $key] = $class;
         }
     }
 
     /**
-     * Register a custom configuration resolver so apps with database settings can override config('coin-pay.*').
+     * Register a custom configuration resolver so apps with database settings can override config('coinpay.*').
      * Signature: fn (string $key, mixed $default): mixed
      */
     public function resolveConfigUsing(Closure $resolver): self
@@ -75,11 +75,11 @@ class CoinPayManager
     }
 
     /**
-     * Read a CoinPay setting using the custom resolver first, falling back to config('coin-pay.*').
+     * Read a CoinPay setting using the custom resolver first, falling back to config('coinpay.*').
      */
     public function getSetting(string $key, mixed $default = null): mixed
     {
-        $configValue = config("coin-pay.{$key}", $default);
+        $configValue = config("coinpay.{$key}", $default);
 
         if ($this->configResolver !== null) {
             $resolved = ($this->configResolver)($key, $configValue);
@@ -96,7 +96,7 @@ class CoinPayManager
     public function invoiceModel(): string
     {
         /** @var class-string<CoinPayInvoice> $model */
-        $model = (string) config('coin-pay.invoice_model', CoinPayInvoice::class);
+        $model = (string) config('coinpay.invoice_model', CoinPayInvoice::class);
 
         return $model;
     }

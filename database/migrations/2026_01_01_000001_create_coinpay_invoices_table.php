@@ -8,7 +8,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        $tableName = config('coin-pay.table_name', 'coin_pay_invoices');
+        $tableName = config('coinpay.table_name', 'coinpay_invoices');
 
         Schema::create($tableName, function (Blueprint $table): void {
             $table->id();
@@ -40,7 +40,7 @@ return new class extends Migration
 
     public function down(): void
     {
-        $tableName = config('coin-pay.table_name', 'coin_pay_invoices');
+        $tableName = config('coinpay.table_name', 'coinpay_invoices');
         Schema::dropIfExists($tableName);
     }
 };

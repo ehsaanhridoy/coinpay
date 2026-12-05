@@ -9,26 +9,26 @@ class CoinPayServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        $this->mergeConfigFrom(__DIR__.'/../config/coin-pay.php', 'coin-pay');
+        $this->mergeConfigFrom(__DIR__.'/../config/coinpay.php', 'coinpay');
 
         $this->app->singleton(CoinPayManager::class, fn (): CoinPayManager => new CoinPayManager);
-        $this->app->alias(CoinPayManager::class, 'coin-pay');
+        $this->app->alias(CoinPayManager::class, 'coinpay');
     }
 
     public function boot(): void
     {
-        if ((bool) config('coin-pay.load_migrations', true)) {
+        if ((bool) config('coinpay.load_migrations', true)) {
             $this->loadMigrationsFrom(__DIR__.'/../database/migrations');
         }
 
         if ($this->app->runningInConsole()) {
             $this->publishes([
-                __DIR__.'/../config/coin-pay.php' => config_path('coin-pay.php'),
-            ], 'coin-pay-config');
+                __DIR__.'/../config/coinpay.php' => config_path('coinpay.php'),
+            ], 'coinpay-config');
 
             $this->publishes([
                 __DIR__.'/../database/migrations' => database_path('migrations'),
-            ], 'coin-pay-migrations');
+            ], 'coinpay-migrations');
 
             $this->commands([
                 VerifyCoinPayInvoicesCommand::class,

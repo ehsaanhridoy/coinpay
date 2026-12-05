@@ -215,7 +215,7 @@ class CoinPayPackageTest extends TestCase
             ]),
         ]);
 
-        $this->artisan('coin-pay:verify')
+        $this->artisan('coinpay:verify')
             ->assertSuccessful();
 
         $this->assertTrue($invoice->fresh()->isApproved());

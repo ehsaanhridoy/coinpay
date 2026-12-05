@@ -13,7 +13,7 @@ class CoinPayInvoice extends Model
 
     public function getTable(): string
     {
-        return (string) config('coin-pay.table_name', parent::getTable());
+        return (string) config('coinpay.table_name', 'coinpay_invoices');
     }
 
     protected function casts(): array

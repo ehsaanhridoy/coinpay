@@ -8,7 +8,7 @@ use Throwable;
 
 class VerifyCoinPayInvoicesCommand extends Command
 {
-    protected $signature = 'coin-pay:verify {--limit=40 : Maximum pending invoices to check per run}';
+    protected $signature = 'coinpay:verify {--limit=40 : Maximum pending invoices to check per run}';
 
     protected $description = 'Verify pending CoinPay blockchain invoices (BEP-20, TRC-20, Litecoin) and auto-credit confirmed deposits';
 

@@ -1,5 +1,5 @@
 {
-    "name": "sario/coin-pay",
+    "name": "sario/coinpay",
     "description": "Self-hosted, zero-fee, non-custodial direct blockchain payment gateway for Laravel supporting USDT (BEP-20 & TRC-20) and Litecoin (LTC) with collision-free micro-offsets and RPC failover.",
     "keywords": [
         "laravel",
@@ -13,10 +13,10 @@
         "blockchain",
         "web3",
         "non-custodial",
-        "coin-pay",
+        "coinpay",
         "sario"
     ],
-    "homepage": "https://github.com/sario/coin-pay",
+    "homepage": "https://github.com/sario/coinpay",
     "license": "MIT",
     "type": "library",
     "authors": [

@@ -1,10 +1,10 @@
 # CoinPay — Self-Hosted Non-Custodial Crypto Gateway for Laravel
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/sario/coin-pay.svg?style=flat-square)](https://packagist.org/packages/sario/coin-pay)
-[![Total Downloads](https://img.shields.io/packagist/dt/sario/coin-pay.svg?style=flat-square)](https://packagist.org/packages/sario/coin-pay)
-[![License](https://img.shields.io/packagist/l/sario/coin-pay.svg?style=flat-square)](LICENSE)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/sario/coinpay.svg?style=flat-square)](https://packagist.org/packages/sario/coinpay)
+[![Total Downloads](https://img.shields.io/packagist/dt/sario/coinpay.svg?style=flat-square)](https://packagist.org/packages/sario/coinpay)
+[![License](https://img.shields.io/packagist/l/sario/coinpay.svg?style=flat-square)](LICENSE)
 
-**CoinPay** (`sario/coin-pay`) is a **zero-fee, non-custodial, direct-to-wallet blockchain payment gateway** for Laravel 11, 12, and 13.
+**CoinPay** (`sario/coinpay`) is a **zero-fee, non-custodial, direct-to-wallet blockchain payment gateway** for Laravel 11, 12, and 13.
 
 Accept **USDT (BEP-20)**, **USDT (TRC-20)**, and **Litecoin (LTC)** directly into your own cold/hot wallet addresses with **0% middleman commission**, **no KYC**, **no third-party gateway accounts**, and **no sweeping gas fees**.
 
@@ -40,17 +40,17 @@ Accept **USDT (BEP-20)**, **USDT (TRC-20)**, and **Litecoin (LTC)** directly int
 Install the package via Composer:
 
 ```bash
-composer require sario/coin-pay
+composer require sario/coinpay
 ```
 
 Publish the configuration file (optional) and run the database migration:
 
 ```bash
-php artisan vendor:publish --tag="coin-pay-config"
+php artisan vendor:publish --tag="coinpay-config"
 php artisan migrate
 ```
 
-*(If you wish to customize the migration before running it, publish it with `php artisan vendor:publish --tag="coin-pay-migrations"`.)*
+*(If you wish to customize the migration before running it, publish it with `php artisan vendor:publish --tag="coinpay-migrations"`.)*
 
 ---
 
@@ -143,7 +143,7 @@ Register the built-in Artisan command in `routes/console.php` so pending invoice
 ```php
 use Illuminate\Support\Facades\Schedule;
 
-Schedule::command('coin-pay:verify')
+Schedule::command('coinpay:verify')
     ->everyMinute()
     ->withoutOverlapping();
 ```
