@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+.phpunit.result.cache
+.phpunit.cache/
+build/
+composer.lock
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

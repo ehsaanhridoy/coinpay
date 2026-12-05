@@ -1,0 +1,70 @@
+{
+    "name": "ehsaanhridoy/coin-pay",
+    "description": "Self-hosted, zero-fee, non-custodial direct blockchain payment gateway for Laravel supporting USDT (BEP-20 & TRC-20) and Litecoin (LTC) with collision-free micro-offsets and RPC failover.",
+    "keywords": [
+        "laravel",
+        "crypto",
+        "payment-gateway",
+        "usdt",
+        "bep20",
+        "trc20",
+        "litecoin",
+        "ltc",
+        "blockchain",
+        "web3",
+        "non-custodial",
+        "coin-pay",
+        "ehsaanhridoy"
+    ],
+    "homepage": "https://github.com/ehsaanhridoy/coin-pay",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Ehsaan Hridoy",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-bcmath": "*",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/events": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EhsaanHridoy\\CoinPay\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EhsaanHridoy\\CoinPay\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "EhsaanHridoy\\CoinPay\\CoinPayServiceProvider"
+            ],
+            "aliases": {
+                "CoinPay": "EhsaanHridoy\\CoinPay\\Facades\\CoinPay"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
